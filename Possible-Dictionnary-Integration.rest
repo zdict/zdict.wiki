@@ -1,0 +1,4 @@
+* [Latin] Latdict: http://latin-dictionary.net/
+* [Japanese] Tangorin: http://tangorin.com/
+* [translator] translate-shell: https://github.com/soimort/translate-shellp
+* [English] Merriam-Webster: http://www.merriam-webster.com/
