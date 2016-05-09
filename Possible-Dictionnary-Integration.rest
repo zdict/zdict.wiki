@@ -2,3 +2,4 @@
 * [Japanese] Tangorin: http://tangorin.com/
 * [translator] translate-shell: https://github.com/soimort/translate-shellp
 * [English] Merriam-Webster: http://www.merriam-webster.com/
+* [Chinese] Pleco https://www.pleco.com/
