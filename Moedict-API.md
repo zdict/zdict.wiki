@@ -1,0 +1,1 @@
+https://github.com/audreyt/moedict-webkit#api-說明
