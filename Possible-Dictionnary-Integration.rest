@@ -1,6 +1,6 @@
 * [Latin] Latdict: http://latin-dictionary.net/
 * [Japanese] Tangorin: http://tangorin.com/
-* [translator] translate-shell: https://github.com/soimort/translate-shellp
+* [translator] translate-shell: https://github.com/soimort/translate-shell
 * [English] Merriam-Webster: http://www.merriam-webster.com/
 * [Chinese] Pleco https://www.pleco.com/
 * [Misc] Wolfram Alpha http://www.wolframalpha.com/
