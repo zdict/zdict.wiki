@@ -1,0 +1,2 @@
+* refer by `ydict <https://github.com/chenpc/ydict>`_
+* `HelloGitHub – 第 20 期 – 16、zdict <https://hellogithub.com/volume/20/>`_
