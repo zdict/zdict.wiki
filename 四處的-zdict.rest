@@ -1,2 +1,4 @@
 * refer by `ydict <https://github.com/chenpc/ydict>`_
+* `My Software Stack – Hungys.blog() – Medium <https://medium.com/hungys-blog/my-software-stack-2a406c1c57c1>`_
 * `HelloGitHub – 第 20 期 – 16、zdict <https://hellogithub.com/volume/20/>`_
+* `Scraping urbandictionary with Python - Stack Overflow <https://stackoverflow.com/a/36226121/3880958>`_
