@@ -3,7 +3,7 @@
 * `HelloGitHub – 第 20 期 – 16、zdict <https://hellogithub.com/volume/20/>`_
     * `《HelloGitHub》第 20 期 - 前端 - 掘金 <https://juejin.im/entry/5a1dfccb6fb9a0450f21b01e>`_
     * `HelloGitHub/HelloGitHub20.md at master · 521xueweihan/HelloGitHub · GitHub <https://github.com/521xueweihan/HelloGitHub/blob/master/content/20/HelloGitHub20.md>`_
-* `Scraping urbandictionary with Python - Stack Overflow <https://stackoverflow.com/a/36226121/3880958>`_
     * `《HelloGitHub》第 20 期 - 削微寒 - 博客园 <http://www.cnblogs.com/xueweihan/p/7913190.html>`_
+* `Scraping urbandictionary with Python - Stack Overflow <https://stackoverflow.com/a/36226121/3880958>`_
 * `_Fire_Fox comments on Google Search - Discord.js - Reddit - /r/discordapp <https://www.reddit.com/r/discordapp/comments/6rsu4q/google_search_discordjs/dl7hauy/>`_
 * `「為什麼 Termsoup 沒有我要的字典？」 – Termsoup （底下回覆） <https://blog.termsoup.com/2016/11/21/why-termsoup-dont-have-dictionary-iwant/#comment-15>`_
