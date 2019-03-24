@@ -8,3 +8,4 @@
 * `_Fire_Fox comments on Google Search - Discord.js - Reddit - /r/discordapp <https://www.reddit.com/r/discordapp/comments/6rsu4q/google_search_discordjs/dl7hauy/>`_
 * `「為什麼 Termsoup 沒有我要的字典？」 – Termsoup （底下回覆） <https://blog.termsoup.com/2016/11/21/why-termsoup-dont-have-dictionary-iwant/#comment-15>`_
 * `zdict 介紹 | Just for noting <https://blog.m157q.tw/posts/2018/01/18/zdict-intro/>`_ 自肥（O
+* `GitHubDaily - 微博 <https://m.weibo.cn/status/4352031391018426>`_
