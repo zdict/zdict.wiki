@@ -1,6 +1,6 @@
 * 2016/03/25: `Scraping urbandictionary with Python - Stack Overflow <https://stackoverflow.com/a/36226121/3880958>`_
 * 2016/10/22: `My Software Stack – Hungys.blog() – Medium <https://medium.com/hungys-blog/my-software-stack-2a406c1c57c1>`_
-* 2017/02/07: Refer by `ydict <https://github.com/chenpc/ydict/commit/a1939726307ba0e76d56ecccfb3b5999f2293934>`_
+* 2017/02/07: `Refer by ydict <https://github.com/chenpc/ydict/commit/a1939726307ba0e76d56ecccfb3b5999f2293934>`_
 * 2017/08/06: `_Fire_Fox comments on Google Search - Discord.js - Reddit - /r/discordapp <https://www.reddit.com/r/discordapp/comments/6rsu4q/google_search_discordjs/dl7hauy/>`_
 *  (已失效) `「為什麼 Termsoup 沒有我要的字典？」 – Termsoup （底下回覆） <https://blog.termsoup.com/2016/11/21/why-termsoup-dont-have-dictionary-iwant/#comment-15>`_
 * 2017/11/29: `HelloGitHub – 第 20 期 – 16、zdict <https://hellogithub.com/volume/20/>`_
