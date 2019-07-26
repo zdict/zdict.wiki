@@ -9,3 +9,4 @@
 * 2018/01/18: `zdict 介紹 | Just for noting <https://blog.m157q.tw/posts/2018/01/18/zdict-intro/>`_ 自肥（O
 * 2019/03/20: `GitHubDaily - 微博 <https://m.weibo.cn/status/4352031391018426>`_
 * 2019/03/21: `Twitter - Python Trending <https://mobile.twitter.com/pythontrending/status/1108696411795644416>`_
+* 2019/06/21: `[Custom API] Urban Dictionary Definition - Nightbot / Custom APIs - NightDev Community Forums <https://community.nightdev.com/t/custom-api-urban-dictionary-definition/9488/2>`_
