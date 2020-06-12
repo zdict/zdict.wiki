@@ -6,6 +6,7 @@
     * `《HelloGitHub》第 20 期 - 前端 - 掘金 <https://juejin.im/entry/5a1dfccb6fb9a0450f21b01e>`_
     * `HelloGitHub/HelloGitHub20.md at master · 521xueweihan/HelloGitHub · GitHub <https://github.com/521xueweihan/HelloGitHub/blob/master/content/20/HelloGitHub20.md>`_
     * `《HelloGitHub》第 20 期 - 削微寒 - 博客园 <http://www.cnblogs.com/xueweihan/p/7913190.html>`_
+    * `Github上好玩的50个python项目汇总 （二） <https://zhuanlan.zhihu.com/p/73443434>`_
 * 2018/01/18: `zdict 介紹 | Just for noting <https://blog.m157q.tw/posts/2018/01/18/zdict-intro/>`_ 自肥（O
 * 2019/03/20: `GitHubDaily - 微博 <https://m.weibo.cn/status/4352031391018426>`_
     * 2019/03/24: `GitHubDaily 周报第 103 期 <https://zhuanlan.zhihu.com/p/60267307>`_
